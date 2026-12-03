@@ -16,9 +16,15 @@ English is the canonical version. A Chinese version is included.
 
 No command needed. Tell your agent, in plain language:
 
-> Install the humanlike-automation skill from renxiaoyaoo/humanlike-automation.
+```
+Install the humanlike-automation skill from renxiaoyaoo/humanlike-automation.
+```
 
-Or in Chinese: “安装 renxiaoyaoo/humanlike-automation 这个 skill。”
+Or in Chinese:
+
+```
+安装 renxiaoyaoo/humanlike-automation 这个 skill。
+```
 
 The agent runs the install for you. The command behind it is one line:
 
