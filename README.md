@@ -1,5 +1,7 @@
 # Humanlike Automation
 
+中文版：[README.zh-CN.md](README.zh-CN.md)
+
 A skill that makes an agent operate a browser or an app the way a person would: uneven rhythm, curved pointer movement, character-by-character typing, scroll in bursts, and a session shape that branches instead of going straight to the target.
 
 English is the canonical version. A Chinese version is included.
