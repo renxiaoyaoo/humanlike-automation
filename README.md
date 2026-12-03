@@ -14,11 +14,19 @@ English is the canonical version. A Chinese version is included.
 
 ## Install
 
+No command needed. Tell your agent, in plain language:
+
+> Install the humanlike-automation skill from renxiaoyaoo/humanlike-automation.
+
+Or in Chinese: “安装 renxiaoyaoo/humanlike-automation 这个 skill。”
+
+The agent runs the install for you. The command behind it is one line:
+
 ```sh
 npx skills add renxiaoyaoo/humanlike-automation
 ```
 
-One line, and it works for Claude Code and other detected agents. Manual install also works:
+Manual install also works:
 
 ```sh
 git clone https://github.com/renxiaoyaoo/humanlike-automation.git ~/.claude/skills/humanlike-automation
