@@ -1,6 +1,12 @@
+---
+name: humanlike-automation
+description: Guides an agent operating a browser or an app the way a person would, with humanlike rhythm, pointer movement, typing, scrolling and session shape. Use when an agent acts in a browser or an app for the user, especially on a signed-in social network, marketplace, chat app or other account-sensitive platform.
+license: MIT
+---
+
 # Humanlike Automation
 
-Use this skill to make an agent operate a browser or an app the way a person would, especially on a signed-in social network, marketplace, chat app or other account-sensitive platform.
+Use this skill to make an agent operate a browser or an app the way a person would, especially on a signed-in social network, marketplace, chat app or other account-sensitive platform. Sources are in references/sources.md.
 
 Priority: platform and account risk reduction > data security > execution efficiency, subject to all hard constraints. Levels: [MUST] is a hard rule. Never break it, and stop when it cannot be met. [SHOULD] is the default. Follow it unless there is a reason, and report the deviation. [MAY] is adjustable. Change it for the situation, and report only a material deviation that affects the task result, safety or authorization.
 

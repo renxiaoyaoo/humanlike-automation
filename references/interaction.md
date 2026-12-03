@@ -60,8 +60,6 @@ Read this file only when SKILL.md points here. Humanlike operation is the defaul
 
 - Linger: use the humanlike-browse route for a signed-in site, and the plain page route for a public page.
 
-- Muse: prefer a connector or an API first. Use the browser only when no direct route exists or a page login session is genuinely required, and say why before using it.
-
 ## Checklists
 
 - Before starting: the task needs a signed-in browser or app, or a public read would do. The account on the page is the account the user meant. The input the task needs is present. The batch size, start time and rest plan vary from the last run for batch work.
