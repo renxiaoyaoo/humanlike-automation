@@ -1,5 +1,5 @@
 ---
-name: humanlike-automation
+name: humanlike-automation-skill
 description: 指导 Agent 像真人一样操作浏览器或 App，包括拟人的节奏、鼠标移动、打字、滚动与会话形状。适用于 Agent 代表用户操作浏览器或 App 的场景，尤其适用于已登录的社交、电商、聊天及其他账号敏感平台。
 license: MIT
 ---

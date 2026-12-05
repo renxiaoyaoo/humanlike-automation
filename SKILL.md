@@ -1,5 +1,5 @@
 ---
-name: humanlike-automation
+name: humanlike-automation-skill
 description: Guides an agent operating a browser or an app the way a person would, with humanlike rhythm, pointer movement, typing, scrolling and session shape. Use when an agent acts in a browser or an app for the user, especially on a signed-in social network, marketplace, chat app or other account-sensitive platform.
 license: MIT
 ---

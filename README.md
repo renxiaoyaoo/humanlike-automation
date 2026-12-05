@@ -19,7 +19,7 @@ English is the canonical version. A Chinese version is included.
 No command needed. Tell your agent, in plain language:
 
 ```
-Install the humanlike-automation skill from renxiaoyaoo/humanlike-automation-skill.
+Install humanlike-automation-skill from renxiaoyaoo/humanlike-automation-skill.
 ```
 
 Or in Chinese:
@@ -37,7 +37,7 @@ npx skills add renxiaoyaoo/humanlike-automation-skill
 Manual install also works:
 
 ```sh
-git clone https://github.com/renxiaoyaoo/humanlike-automation-skill.git ~/.claude/skills/humanlike-automation
+git clone https://github.com/renxiaoyaoo/humanlike-automation-skill.git ~/.claude/skills/humanlike-automation-skill
 ```
 
 ## Use
