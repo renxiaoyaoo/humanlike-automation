@@ -19,25 +19,25 @@ English version: [README.md](README.md)
 不用敲命令，直接跟你的 Agent 说：
 
 ```
-安装 renxiaoyaoo/humanlike-automation 这个 skill。
+安装 renxiaoyaoo/humanlike-automation-skill 这个 skill。
 ```
 
 英文这样说：
 
 ```
-Install the humanlike-automation skill from renxiaoyaoo/humanlike-automation.
+Install the humanlike-automation skill from renxiaoyaoo/humanlike-automation-skill.
 ```
 
 Agent 会自己完成安装。背后用的是一行命令：
 
 ```sh
-npx skills add renxiaoyaoo/humanlike-automation
+npx skills add renxiaoyaoo/humanlike-automation-skill
 ```
 
 手动安装也可以：
 
 ```sh
-git clone https://github.com/renxiaoyaoo/humanlike-automation.git ~/.claude/skills/humanlike-automation
+git clone https://github.com/renxiaoyaoo/humanlike-automation-skill.git ~/.claude/skills/humanlike-automation
 ```
 
 ## 使用
